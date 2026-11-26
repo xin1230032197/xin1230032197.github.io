@@ -66,5 +66,19 @@
         "order": 1000
       }
     ]
+  },
+  {
+    "id": "suan-fa-shua-ti",
+    "slug": "suan-fa-shua-ti",
+    "title": "算法刷题",
+    "order": 1000,
+    "children": [
+      {
+        "id": "hot-100",
+        "slug": "hot-100",
+        "title": "hot-100",
+        "order": 1000
+      }
+    ]
   }
 ]
