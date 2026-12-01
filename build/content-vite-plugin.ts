@@ -68,7 +68,7 @@ export function codexContent(): Plugin {
       const result = await getImages();
       for (const [fileName, source] of result.assets) this.emitFile({ type: "asset", fileName, source });
       const { originalBytes, optimizedBytes, originals } = result.stats;
-      console.log(`[Article images] ${originals} images: ${(originalBytes / 1048576).toFixed(1)} MB → ${(optimizedBytes / 1048576).toFixed(1)} MB at full resolution; responsive sizes generated.`);
+      console.log(`[Article images] ${originals} images: ${(originalBytes / 1048576).toFixed(1)} MiB → ${(optimizedBytes / 1048576).toFixed(1)} MiB using the largest published candidates.`);
     },
     configureServer(server) {
       const contentRoot = path.join(root, "content");

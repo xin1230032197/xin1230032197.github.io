@@ -11,7 +11,7 @@ import { MarkdownTable } from "./MarkdownTable";
 import knowledge from "virtual:codex-knowledge";
 import { remarkWikiLinks } from "@/lib/wiki-links";
 import images from "virtual:codex-images";
-import { articleImage } from "@/lib/article-image";
+import { articleImage, articleImageSizes } from "@/lib/article-image";
 
 function Heading({
   level,
@@ -54,7 +54,13 @@ export function MarkdownContent({ body }: { body: string }) {
         img: ({ node: _node, ...props }) => {
           void _node;
           const optimized = articleImage(images, typeof props.src === "string" ? props.src : "");
-          return createElement("img", { ...props, ...optimized, loading: "lazy", decoding: "async" });
+          return createElement("img", {
+            ...props,
+            ...optimized,
+            sizes: optimized?.srcSet ? `auto, ${articleImageSizes}` : undefined,
+            loading: "lazy",
+            decoding: "async",
+          });
         },
         pre: ({ node, children }) => (
           <CodeBlock
