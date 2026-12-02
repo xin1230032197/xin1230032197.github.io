@@ -77,7 +77,7 @@
 }
 #codex-nebula .m-reader { height: 100%; min-height: 0; overflow-y: auto; overscroll-behavior: contain; outline: 0; }
 #codex-nebula .m-reading-page { min-width: 0; }
-#codex-nebula .article-body { font: 16px/2 var(--prose); color: var(--sky-text); }
+#codex-nebula .article-body { font: 16px/2 var(--prose); }
 #codex-nebula .article-body p { overflow-wrap: anywhere; }
 #codex-nebula .m-own-note { padding: 8px 12px; border: 1px solid var(--sky-line); border-radius: 18px; background: var(--sky-panel); opacity: .65; }
 #codex-nebula .m-own-note:hover { opacity: 1; }

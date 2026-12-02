@@ -63,23 +63,24 @@ export function ReadingPalette() {
         <button type="button" aria-pressed={palette === "theme"} onClick={() => setPalette("theme")}>
           跟随主题
         </button>
-        <button type="button" aria-pressed={palette === "spectrum"} onClick={() => setPalette("spectrum")}>
+        <button type="button" title="参考早期 QQ 空间的留言配色" aria-pressed={palette === "spectrum"} onClick={() => setPalette("spectrum")}>
           <span className="spectrum-swatch" aria-hidden="true" /> 五彩
         </button>
         <label>
           <input
             type="color"
             value={custom ? palette : defaultColor}
-            aria-label="自选正文强调色"
+            aria-label="自选正文颜色"
             onChange={(event) => setPalette(event.currentTarget.value)}
           />
           自选
         </label>
       </div>
       <div className="reading-palette-sample markdown-palette" aria-label="配色预览">
+        <span>正文</span>
         <strong>加粗</strong>
-        <span>• 列表</span>
-        <span>链接</span>
+        <span className="sample-list">• 列表</span>
+        <span className="sample-link">链接</span>
       </div>
     </details>
   );
