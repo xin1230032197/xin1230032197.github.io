@@ -57,7 +57,7 @@
     "id": "ai-infra",
     "slug": "ai-infra",
     "title": "ai infra",
-    "order": 1000,
+    "order": 40,
     "children": [
       {
         "id": "ru-men-zhun-bei",
@@ -71,12 +71,40 @@
     "id": "suan-fa-shua-ti",
     "slug": "suan-fa-shua-ti",
     "title": "算法刷题",
-    "order": 1000,
+    "order": 50,
     "children": [
       {
         "id": "hot-100",
         "slug": "hot-100",
         "title": "hot-100",
+        "order": 1000
+      }
+    ]
+  },
+  {
+    "id": "3blue1brown-sui-bi",
+    "slug": "3blue1brown-sui-bi",
+    "title": "3Blue1Brown随笔",
+    "order": 1000,
+    "children": [
+      {
+        "id": "wei-ji-fen",
+        "slug": "wei-ji-fen",
+        "title": "微积分",
+        "order": 1000
+      }
+    ]
+  },
+  {
+    "id": "cuo-ti-ben",
+    "slug": "cuo-ti-ben",
+    "title": "错题本",
+    "order": 1000,
+    "children": [
+      {
+        "id": "shu-xue",
+        "slug": "shu-xue",
+        "title": "数学",
         "order": 1000
       }
     ]

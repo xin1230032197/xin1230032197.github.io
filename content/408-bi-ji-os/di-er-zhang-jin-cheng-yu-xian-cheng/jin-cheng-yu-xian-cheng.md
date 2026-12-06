@@ -2,7 +2,7 @@
 title: 进程与线程
 description: ""
 date: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-04
 tags: []
 aliases: []
 order: 0
@@ -557,11 +557,11 @@ mother(){
 由此，一共设置 3 个变量。
 
 ```c++
-semaphore table=0,apple=0,orange=0;
+semaphore table=2,apple=0,orange=0;
 son(){
 	while(true)
 	p(apple);
-	v(plant);
+	v(table);
 }
 father(){
 	while(true)
@@ -753,3 +753,4 @@ ph(){
 	- 对于类似于 IO work 3 设备的这种题目，画甘特图可以把设备列成y轴
  
 - 注意多级反馈队列的核心是多机调度+优先级调度+动态迁移 选不选择RR由设定设定
+- 可重入的程序代码：可以多次重复使用的代码，不会因为其他进程的使用影响的代码
